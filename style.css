@@ -1,0 +1,38 @@
+h1 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border: rgb(255, 255, 255);
+    text-align: justify;
+}
+
+.iniciarbutton{
+    width: 10px;
+    padding-left: 5.5%;
+    padding-top: 3%;
+}
+body{
+    border: 6%;
+    background-color: rgb(49, 110, 189);
+    background-size: cover;                                                                                                                                         
+    
+}
+
+.bancodeopçoes{
+    outline-color: rgb(115, 134, 241);
+    height: 600px;
+    width: 500px;
+    padding-left: 100px;
+    padding-top: 12%;
+}
+
+.carousel-inner{
+    padding-top: 7%;
+    padding-inline-end: 20%;
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-block-end: 40%;
+    image-orientation: center;
+    
+    
+  
+}
+
